@@ -1,4 +1,5 @@
 # Writes the entry picture to entry.png for the grader.
+# One frame: paw on the keys, gibberish on screen, innocence on the face.
 # The artwork is an original flat illustration drawn for this entry
 # (a cat caught on the keyboard, denying everything) and embedded
 # here as base64 so the program needs no other files.
@@ -3148,6 +3149,7 @@ PNG_B64 = (
 
 
 def main():
+    # MAKEFUN_OUTPUT_DIR lets the same program run locally for a preview.
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.png")
