@@ -3,6 +3,7 @@
 # flat illustration drawn for this entry: an orange cat sprawled across
 # a keyboard, one paw still planted on the keys, wide innocent eyes and
 # a "who, me?" bubble, while the monitor glows with typed gibberish.
+# Letters pop off the pressed keys: the crime is still in progress.
 import os
 import shutil
 
